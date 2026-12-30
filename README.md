@@ -4,7 +4,7 @@ Files from Ashar Farooq's personal MIT Athena account: a small landing page serv
 
 ## Contents
 
-- **Landing page**: `index.html` and `styles.css`. A Bootstrap 4 page with a scrolling name header, color-cycling CSS animations, and a "Connect" section of profile links. `resume.pdf` is a resume.
+- **Landing page**: `index.html` and `styles.css`. A Bootstrap 4 page with a scrolling name header, color-cycling CSS animations, and a "Connect" section of profile links.
 - **`ethersim/`**: Go program that simulates an old-style, half-duplex Ethernet link, including exponential backoff and checksumming/voluntary packet corruption. Run `-s` to start the emulated medium and `-c [ID]` to attach nodes. See `ethersim/README.txt`.
 - **`mapreduce/`**: single-machine, multi-process MapReduce in Python (`multiprocessing.Pool`), with a WordCount example over `warandpeace.txt`.
 - **`wal-sys.py`**, **`LOG`**, **`DB`**: a write-ahead-log transaction system (Python 2) with redo/undo recovery and checkpoints; `LOG` and `DB` are its log and account-balance store.
